@@ -1,0 +1,17 @@
+{
+  "name": "neshamatech-whatsapp-bot",
+  "version": "0.1.0",
+  "private": true,
+  "description": "WhatsApp assistant for NeshamaTech: FAQ and sign-up, support triage, events, suggestion alerts with yes/no replies.",
+  "type": "module",
+  "engines": { "node": ">=22.13" },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning --env-file-if-exists=.env src/index.js",
+    "test": "node --disable-warning=ExperimentalWarning --test \"test/*.test.js\"",
+    "simulate": "node --disable-warning=ExperimentalWarning --env-file-if-exists=.env scripts/simulate.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.23.0",
+    "express": "^4.21.0"
+  }
+}

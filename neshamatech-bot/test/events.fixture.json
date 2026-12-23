@@ -1,0 +1,5 @@
+[
+  { "id": "past", "title_en": "Past event", "date": "2020-01-01" },
+  { "id": "future", "title_en": "Future event", "date": "2999-01-01", "city": "Ra'anana" },
+  { "id": "earlier-future", "title_en": "Sooner", "date": "2998-06-01" }
+]

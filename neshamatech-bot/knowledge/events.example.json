@@ -1,0 +1,15 @@
+[
+  {
+    "id": "example-2027-01",
+    "title_he": "ערב היכרויות - דוגמה",
+    "title_en": "Singles evening - example",
+    "date": "2027-02-10",
+    "time": "20:00",
+    "city": "Ra'anana",
+    "venue": "Venue name, street and number",
+    "age_range": "28-40",
+    "price": "80 NIS (60 NIS early bird until 2027-02-05)",
+    "signup_url": "https://neshamatech.com/events/example",
+    "notes": "Limited places. Register on the website; sign up on the day if places remain."
+  }
+]
